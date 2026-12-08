@@ -1,6 +1,10 @@
 {
   "gdata": "04834d39008a67e59b4f1b2b185e402d8752aa10e949f6aef6cceddd2d742415",
   "bundles": {
+    "UPDATE REQUIRED - this FG AntiCheat version is outdated. Download the latest FGAntiCheat.dll from github.com/theblums/Fall-Guys-Anti-Cheat/releases and replace the old one": {
+      "size": 0,
+      "sha256": ""
+    },
     "002a3954b1c1c7333909430ec1bbd413.bundle": {
       "size": 515052,
       "sha256": "da69e6bb3949f7fbdf4db3afaab333d477316209cc33c40115372a3375e98155",
